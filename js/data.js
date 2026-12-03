@@ -114,7 +114,7 @@ window.INTI = {
             "o_gx84_unidad_9OYWFH4Q.webp",
             "o_gx84_unidad_I56ZXQK7.webp"
         ],
-        "activa": true
+        "activa": false
     },
     {
         "id": "cabana-5-de-4-personas",
@@ -148,7 +148,7 @@ window.INTI = {
             "o_gx84_unidad_D2JHH4IK.webp",
             "o_gx84_unidad_ZGWKJ3AC.webp"
         ],
-        "activa": true
+        "activa": false
     },
     {
         "id": "cabana-6-de-4-personas",
@@ -269,7 +269,7 @@ window.INTI = {
         "servicios": [],
         "portada": null,
         "fotos": [],
-        "activa": true
+        "activa": false
     }
 ],
 
