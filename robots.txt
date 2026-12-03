@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# COMPLETAR: reemplazar TU-DOMINIO por el dominio real
+Sitemap: https://TU-DOMINIO.netlify.app/sitemap.xml
