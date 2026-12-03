@@ -96,10 +96,12 @@ body.review .hero { min-height: calc(100svh - 110px); }
 #cabanas { background: var(--linen); }
 #cabanas h2 { max-width: 15ch; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem; }
-.card { display: flex; flex-direction: column; min-width: 0; background: var(--white); }
-.card-media { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #d4d3c5; aspect-ratio: 1.54; overflow: hidden; cursor: pointer; }
+.card { display: flex; flex-direction: column; min-width: 0; height: 100%; background: var(--white); }
+.card-media { position: relative; display: block; width: 100%; height: 340px; padding: 0; border: 0; background: #d4d3c5; overflow: hidden; cursor: pointer; }
 .card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s ease; }
 .card-media:hover img { transform: scale(1.035); }
+.card-media--empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; background: var(--forest); color: var(--white); cursor: default; text-transform: uppercase; letter-spacing: .2em; font-size: .66rem; }
+.empty-media-brand { font: 400 2.3rem/1 var(--serif); letter-spacing: -.05em; text-transform: none; }
 .badge { position: absolute; right: 1rem; bottom: 1rem; padding: .45rem .7rem; background: rgba(23,45,37,.86); color: var(--white); font-size: .62rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .card-body { display: flex; flex-direction: column; flex: 1; gap: 1.2rem; padding: 1.6rem 1.7rem 1.8rem; }
 .card-body h3 { color: var(--forest); font-size: 1.9rem; }
@@ -109,6 +111,8 @@ body.review .hero { min-height: calc(100svh - 110px); }
 .specs dd { margin-top: .38rem; color: var(--forest); font-size: .9rem; font-weight: 600; overflow-wrap: anywhere; }
 .card-body .row { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; }
 .card-body .btn { flex: 1 1 180px; font-size: .65rem; }
+.card-feature { color: var(--forest); font-size: .82rem; font-weight: 700; }
+.photo-pending { display: flex; align-items: center; justify-content: center; flex: 1 1 180px; padding: .7rem; border: 1px solid var(--line); color: var(--muted); font-size: .67rem; font-weight: 700; letter-spacing: .08em; text-align: center; text-transform: uppercase; }
 .todo { display: inline-block; margin: .15rem; padding: .16rem .35rem; border: 1px solid #b29965; color: #745723; background: #f6edcf; font: 600 .65rem/1.3 var(--sans); }
 body:not(.review) .todo { display: none; }
 .review-banner { position: relative; z-index: 21; padding: .45rem 1rem; background: #f4e7b8; color: #60491b; text-align: center; font: 600 .72rem/1.4 var(--sans); }
@@ -229,7 +233,7 @@ dialog::backdrop { background: rgba(10,25,18,.85); }
   .facts { gap: .7rem; margin-top: 2.2rem; }
   .facts dd { font-size: 1.05rem; }
   .grid { grid-template-columns: 1fr; gap: 1.3rem; }
-  .card-media { aspect-ratio: 1.4; }
+  .card-media { height: 260px; }
   .card-body { padding: 1.4rem; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 150px; gap: .45rem; }
   .gallery button:first-child { grid-column: span 2; grid-row: span 2; }
@@ -251,6 +255,8 @@ dialog::backdrop { background: rgba(10,25,18,.85); }
   .specs div:last-child { grid-column: span 2; }
   .card-body .row { flex-direction: column; }
   .card-body .btn { flex: auto; width: 100%; }
+  .photo-pending { flex: auto; min-height: 48px; }
+  .card-media { height: 220px; }
   .gallery { grid-auto-rows: 126px; }
   .gallery button:first-child { grid-row: span 2; }
   .services { grid-template-columns: 1fr; }

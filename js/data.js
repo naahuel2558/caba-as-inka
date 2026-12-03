@@ -21,15 +21,15 @@ window.INTI = {
     checkOut: "10:00"
   },
 
-  /* Una entrada por cabaña. "id" = carpeta dentro de img/cabanas/.
-     capacidad salió del nombre de la carpeta original: confirmar (capacidadConfirmada). */
+  /* Los id de las primeras ocho unidades conservan los nombres de carpeta
+     originales para no romper las rutas de fotos. Las capacidades y los nombres
+     visibles fueron confirmados después. */
   CABANAS: [
     {
         "id": "cabana-1-de-4-personas",
         "nombre": "Cabaña 1",
-        "carpetaOriginal": "Cabaña 1 de 4 personas",
-        "capacidad": 4,
-        "capacidadConfirmada": false,
+        "capacidad": 5,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -46,9 +46,8 @@ window.INTI = {
     {
         "id": "cabana-2-de-4-personas",
         "nombre": "Cabaña 2",
-        "carpetaOriginal": "Cabaña 2 de 4 personas",
         "capacidad": 4,
-        "capacidadConfirmada": false,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -72,9 +71,8 @@ window.INTI = {
     {
         "id": "cabana-3-de-4-personas",
         "nombre": "Cabaña 3",
-        "carpetaOriginal": "Cabaña 3 de 4 personas",
-        "capacidad": 4,
-        "capacidadConfirmada": false,
+        "capacidad": 6,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -94,10 +92,9 @@ window.INTI = {
     },
     {
         "id": "cabana-4-de-2-personas",
-        "nombre": "Cabaña 4",
-        "carpetaOriginal": "Cabaña 4 de 2 personas",
+        "nombre": "Suite 4",
         "capacidad": 2,
-        "capacidadConfirmada": false,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -121,10 +118,9 @@ window.INTI = {
     },
     {
         "id": "cabana-5-de-4-personas",
-        "nombre": "Cabaña 5",
-        "carpetaOriginal": "Cabaña 5 de 4 personas",
-        "capacidad": 4,
-        "capacidadConfirmada": false,
+        "nombre": "Suite 5",
+        "capacidad": 2,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -157,9 +153,8 @@ window.INTI = {
     {
         "id": "cabana-6-de-4-personas",
         "nombre": "Cabaña 6",
-        "carpetaOriginal": "cabana 6 de 4 personas",
-        "capacidad": 4,
-        "capacidadConfirmada": false,
+        "capacidad": 6,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -183,9 +178,8 @@ window.INTI = {
     {
         "id": "cabana-8-de-3-personas",
         "nombre": "Cabaña 8",
-        "carpetaOriginal": "cabana 8 de 3 personas",
         "capacidad": 3,
-        "capacidadConfirmada": false,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
@@ -213,13 +207,12 @@ window.INTI = {
     {
         "id": "cabana-9-de-3-personas",
         "nombre": "Cabaña 9",
-        "carpetaOriginal": "cabana 9 de 3 personas",
         "capacidad": 3,
-        "capacidadConfirmada": false,
+        "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": null,
         "descripcion": null,
-        "servicios": [],
+        "servicios": ["Hidromasaje"],
         "portada": "gx84-Cabana-PD8CNPAE.webp",
         "fotos": [
             "gx84-Cabana-PD8CNPAE.webp",
@@ -237,6 +230,32 @@ window.INTI = {
             "gx84-Cabana-YBS1AV9D.webp",
             "gx84-Cabana-Z7PZCLAS.webp"
         ],
+        "activa": true
+    },
+    {
+        "id": "suite-10",
+        "nombre": "Suite 10",
+        "capacidad": 2,
+        "capacidadConfirmada": true,
+        "habitaciones": null,
+        "banos": null,
+        "descripcion": null,
+        "servicios": [],
+        "portada": null,
+        "fotos": [],
+        "activa": true
+    },
+    {
+        "id": "suite-11",
+        "nombre": "Suite 11",
+        "capacidad": 2,
+        "capacidadConfirmada": true,
+        "habitaciones": null,
+        "banos": null,
+        "descripcion": null,
+        "servicios": [],
+        "portada": null,
+        "fotos": [],
         "activa": true
     }
 ],
