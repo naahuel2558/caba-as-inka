@@ -233,7 +233,7 @@ window.INTI = {
         "activa": true
     },
     {
-        "id": "suite-10",
+        "id": "cabana-10-de-2-persona",
         "nombre": "Suite 10",
         "capacidad": 2,
         "capacidadConfirmada": true,
@@ -241,8 +241,21 @@ window.INTI = {
         "banos": null,
         "descripcion": null,
         "servicios": [],
-        "portada": null,
-        "fotos": [],
+        "portada": "WhatsApp Image 2026-12-03 at 6.01.20 PM (4).jpeg",
+        "fotos": [
+            "WhatsApp Image 2026-12-03 at 6.01.20 PM (4).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.20 PM (3).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.22 PM (1).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.22 PM (2).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.22 PM.jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.21 PM (1).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.21 PM (2).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.21 PM (3).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.21 PM.jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.20 PM.jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.20 PM (1).jpeg",
+            "WhatsApp Image 2026-12-03 at 6.01.20 PM (2).jpeg"
+        ],
         "activa": true
     },
     {

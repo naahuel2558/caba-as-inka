@@ -171,9 +171,10 @@ footer { padding: 1.55rem 0; background: #11231c; color: #b7c5b9; font-size: .72
 dialog { width: min(1120px, 96vw); max-width: none; max-height: 94vh; padding: 0; border: 0; border-radius: 0; background: var(--paper); color: var(--ink); overflow: auto; }
 dialog::backdrop { background: rgba(10,25,18,.85); }
 .close { position: absolute; top: 10px; right: 10px; z-index: 5; width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--white); color: var(--forest); font-size: 1.6rem; line-height: 1; cursor: pointer; }
-.viewer { display: grid; grid-template-columns: 1.5fr 1fr; }
-.stage { position: relative; aspect-ratio: 4 / 3; background: #14231d; }
-.stage img { width: 100%; height: 100%; object-fit: contain; }
+.viewer { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.media { min-width: 0; }
+.stage { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: #14231d; }
+.stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,253,248,.9); color: var(--forest); font-size: 1.7rem; line-height: 1; cursor: pointer; }
 .prev { left: 12px; }
 .next { right: 12px; }
@@ -241,7 +242,7 @@ dialog::backdrop { background: rgba(10,25,18,.85); }
   .services { gap: 0 1.4rem; }
   .services li { min-height: 88px; font-size: .83rem; }
   #ubicacion .split > img { order: 0; height: 350px; }
-  .viewer { grid-template-columns: 1fr; }
+  .viewer { grid-template-columns: minmax(0, 1fr); }
   .info { padding: 1.5rem; }
 }
 @media (max-width: 430px) {
