@@ -143,17 +143,6 @@ body:not(.review) .todo { display: none; }
 #ubicacion p { color: #56645b; max-width: 45ch; }
 #ubicacion p + p { margin-top: 1.2rem; }
 
-/* Questions */
-#faq { background: var(--linen); }
-#faq h2 { margin-bottom: 2.2rem; }
-details { border-top: 1px solid #c9c7bc; }
-details:last-child { border-bottom: 1px solid #c9c7bc; }
-summary { display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; list-style: none; cursor: pointer; color: var(--forest); font-weight: 600; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; flex: none; color: #8a6a43; font: 400 1.4rem/1 var(--serif); }
-details[open] summary::after { content: "−"; }
-details p { max-width: 70ch; padding: 0 2rem 1.35rem 0; color: var(--muted); }
-
 /* Closing */
 .contact { padding: clamp(6rem, 9vw, 10rem) 0; background: var(--forest-deep); color: var(--white); }
 .contact h2 { font-size: clamp(3.3rem, 6vw, 6.3rem); }
