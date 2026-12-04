@@ -44,6 +44,7 @@
     <article class="card">
       ${c.fotos.length ? `<button class="card-media" data-cabana="${esc(c.id)}" aria-label="Ver fotos y detalles de ${esc(c.nombre)}">
         <img src="${base(c)}${esc(c.portada)}" alt="${esc(c.nombre)}: foto principal" width="750" height="564" loading="lazy">
+        ${c.servicios && c.servicios.length ? `<span class="badge-feature">${c.servicios.map(esc).join(" · ")}</span>` : ""}
         <span class="badge">${c.fotos.length} fotos</span>
       </button>` : `<div class="card-media card-media--empty" role="img" aria-label="${esc(c.nombre)}: fotos pendientes">
         <span class="empty-media-brand">Inti Kunak</span><span>Fotos pendientes</span>
@@ -51,7 +52,6 @@
       <div class="card-body">
         <h3>${esc(c.nombre)}</h3>
         ${specs(c)}
-        ${c.servicios && c.servicios.length ? `<p class="card-feature">${c.servicios.map(esc).join(" · ")}</p>` : ""}
         <div class="row">
           ${c.fotos.length ? `<button class="btn btn-light" data-cabana="${esc(c.id)}">Ver fotos y detalles</button>` : `<span class="photo-pending">Galería pendiente</span>`}
           <button class="btn btn-wa" type="button" data-contact-demo>Consultar disponibilidad</button>
