@@ -1,22 +1,15 @@
 (() => {
   "use strict";
-  const { SITE, CABANAS, ESPACIOS_COMUNES } = window.INTI;
+  const { CABANAS, ESPACIOS_COMUNES } = window.INTI;
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-  const todo = (t) => `<span class="todo">Completar: ${t}</span>`;
-  const val = (v, label, suf = "") => (v === null || v === undefined || v === "" ? todo(label) : esc(v) + suf);
   const base = (c) => `img/cabanas/${c.id}/`;
+  const spec = (label, value) => (value === null || value === undefined || value === "" ? "" :
+    `<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`);
   const specs = (c) => `<dl class="specs">
-      <div><dt>Huéspedes</dt><dd>${val(c.capacidad, "capacidad")}${c.capacidadConfirmada ? "" : todo("confirmar")}</dd></div>
-      <div><dt>Habitac.</dt><dd>${val(c.habitaciones, "n.º")}</dd></div>
-      <div><dt>Baños</dt><dd>${val(c.banos, "n.º")}</dd></div></dl>`;
-
-  /* ---------- Modo revisión (datos faltantes resaltados) ---------- */
-  if (SITE.modoRevision) {
-    document.body.classList.add("review");
-    document.body.insertAdjacentHTML("afterbegin",
-      `<div class="review-banner">MODO REVISIÓN: lo marcado en amarillo son datos por completar. Ponelo en <b>false</b> en js/data.js antes de publicar.</div>`);
-  }
+      ${spec("Huéspedes", c.capacidad)}
+      ${spec("Habitac.", c.habitaciones)}
+      ${spec("Baños", c.banos)}</dl>`;
 
   /* ---------- Contacto desactivado en esta vista de prueba ---------- */
   let demoNoticeTimer;
@@ -91,8 +84,7 @@
       <p class="eyebrow dark">Nuestras cabañas</p>
       <h2 id="v-title">${esc(c.nombre)}</h2>
       ${specs(c)}
-      <h3>Servicios y comodidades</h3>
-      ${c.servicios && c.servicios.length ? `<ul class="chips">${c.servicios.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : todo("servicios de esta cabaña")}
+      ${c.servicios && c.servicios.length ? `<h3>Servicios y comodidades</h3><ul class="chips">${c.servicios.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
       <button class="btn btn-wa" type="button" data-contact-demo>Consultar disponibilidad de la ${esc(c.nombre)}</button>`);
   }
   function openComun(i) {

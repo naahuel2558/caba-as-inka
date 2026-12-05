@@ -9,14 +9,12 @@
    3. Completá capacidad, habitaciones, banos y servicios.
    Para ocultar una cabaña sin borrarla: "activa": false.
    ------------------------------------------------------------
-   Los campos en null / [] son DATOS FALTANTES. Mientras
-   SITE.modoRevision sea true se ven resaltados en amarillo.
-   ANTES DE PUBLICAR: poné modoRevision en false.
+   Los campos en null / [] son datos pendientes. No se muestran
+   en las fichas públicas hasta que se confirmen.
    ============================================================ */
 window.INTI = {
   SITE: {
     nombre: "Inti Kunak Cabañas",
-    modoRevision: true,
     checkIn: "14:00",
     checkOut: "10:00"
   },
@@ -92,7 +90,7 @@ window.INTI = {
         "nombre": "Suite 4",
         "capacidad": 2,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
         "servicios": [],
         "portada": "WhatsApp Image 2026-12-04 at 8.30.52 PM (1).jpeg",
