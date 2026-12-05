@@ -6,7 +6,7 @@
    1. Creá la carpeta  img/cabanas/<id>/  y poné sus fotos (.webp o .jpg).
    2. Copiá un bloque de CABANAS, cambiá "id" (= nombre de la carpeta),
       "nombre", "portada" (foto principal) y la lista "fotos".
-   3. Completá capacidad, habitaciones, banos, descripcion y servicios.
+   3. Completá capacidad, habitaciones, banos y servicios.
    Para ocultar una cabaña sin borrarla: "activa": false.
    ------------------------------------------------------------
    Los campos en null / [] son DATOS FALTANTES. Mientras
@@ -30,9 +30,8 @@ window.INTI = {
         "nombre": "Cabaña 1",
         "capacidad": 5,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "gx84-Cabana-22KLO241.webp",
         "fotos": [
@@ -48,9 +47,8 @@ window.INTI = {
         "nombre": "Cabaña 2",
         "capacidad": 4,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "gx84-Cabana-L2QVXRHY.webp",
         "fotos": [
@@ -73,9 +71,8 @@ window.INTI = {
         "nombre": "Cabaña 3",
         "capacidad": 6,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 2,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "o_gx84_unidad_8IA6TFAG.webp",
         "fotos": [
@@ -97,7 +94,6 @@ window.INTI = {
         "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "WhatsApp Image 2026-12-04 at 8.30.52 PM (1).jpeg",
         "fotos": [
@@ -123,7 +119,6 @@ window.INTI = {
         "capacidadConfirmada": true,
         "habitaciones": null,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "gx84-Cabana-JNOIFLGC.webp",
         "fotos": [
@@ -155,9 +150,8 @@ window.INTI = {
         "nombre": "Cabaña 6",
         "capacidad": 6,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 6,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "gx84-Cabana-MXSLKN3X.webp",
         "fotos": [
@@ -180,9 +174,8 @@ window.INTI = {
         "nombre": "Cabaña 8",
         "capacidad": 3,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "gx84-Cabana-DWDKPVDF.webp",
         "fotos": [
@@ -209,9 +202,8 @@ window.INTI = {
         "nombre": "Cabaña 9",
         "capacidad": 3,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": ["Hidromasaje"],
         "portada": "gx84-Cabana-PD8CNPAE.webp",
         "fotos": [
@@ -237,9 +229,8 @@ window.INTI = {
         "nombre": "Suite 10",
         "capacidad": 2,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": "WhatsApp Image 2026-12-04 at 8.30.19 PM (3).jpeg",
         "fotos": [
@@ -258,9 +249,8 @@ window.INTI = {
         "nombre": "Suite 11",
         "capacidad": 2,
         "capacidadConfirmada": true,
-        "habitaciones": null,
+        "habitaciones": 1,
         "banos": 1,
-        "descripcion": null,
         "servicios": [],
         "portada": null,
         "fotos": [],

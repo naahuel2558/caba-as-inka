@@ -90,7 +90,6 @@
     open(base(c), fotos, `
       <p class="eyebrow dark">Nuestras cabañas</p>
       <h2 id="v-title">${esc(c.nombre)}</h2>
-      <p>${c.descripcion ? esc(c.descripcion) : todo("descripción de esta cabaña")}</p>
       ${specs(c)}
       <h3>Servicios y comodidades</h3>
       ${c.servicios && c.servicios.length ? `<ul class="chips">${c.servicios.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : todo("servicios de esta cabaña")}
